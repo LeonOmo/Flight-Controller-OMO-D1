@@ -1,4 +1,4 @@
-Designator,Component,Link,Description,Price,
+Designator,Component,Link,Description,Price
 U1,STM32F722RET6,C118207,Main MCU,
 U4,BMI270,C2836813,Gyro and accelerometer,
 U2,AMS1117-3.3,C5632159,3.3V regulator,
